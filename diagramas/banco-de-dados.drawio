@@ -1,0 +1,146 @@
+<mxGraphModel dx="1200" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="980" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- Tabela: usuario -->
+    <mxCell id="t_usuario" value="usuario" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeColor=#233862;strokeWidth=2;fillColor=#dae8fc;fontColor=#233862;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="70" y="70" width="230" height="178" as="geometry" />
+    </mxCell>
+    <mxCell id="u_pk" value="PK id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_usuario">
+      <mxGeometry y="28" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="u_c1" value="nome: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_usuario">
+      <mxGeometry y="53" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="u_c2" value="email: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_usuario">
+      <mxGeometry y="78" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="u_c3" value="senha: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_usuario">
+      <mxGeometry y="103" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="u_c4" value="tipo: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_usuario">
+      <mxGeometry y="128" width="230" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- Tabela: obra -->
+    <mxCell id="t_obra" value="obra" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeColor=#233862;strokeWidth=2;fillColor=#dae8fc;fontColor=#233862;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="70" y="420" width="230" height="153" as="geometry" />
+    </mxCell>
+    <mxCell id="o_pk" value="PK id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_obra">
+      <mxGeometry y="28" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="o_c1" value="titulo: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_obra">
+      <mxGeometry y="53" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="o_c2" value="autor: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_obra">
+      <mxGeometry y="78" width="230" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="o_c3" value="total_capitulos: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_obra">
+      <mxGeometry y="103" width="230" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- Tabela: encontro -->
+    <mxCell id="t_encontro" value="encontro" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeColor=#233862;strokeWidth=2;fillColor=#dae8fc;fontColor=#233862;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="510" y="70" width="240" height="228" as="geometry" />
+    </mxCell>
+    <mxCell id="e_pk" value="PK id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_encontro">
+      <mxGeometry y="28" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="e_c1" value="data_hora: TIMESTAMP" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_encontro">
+      <mxGeometry y="53" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="e_c2" value="local_url: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_encontro">
+      <mxGeometry y="78" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="e_c3" value="limite_vagas: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_encontro">
+      <mxGeometry y="103" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="e_fk1" value="FK obra_id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_encontro">
+      <mxGeometry y="128" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="e_fk2" value="FK usuario_id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_encontro">
+      <mxGeometry y="153" width="240" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- Tabela: inscricao -->
+    <mxCell id="t_inscricao" value="inscricao" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeColor=#233862;strokeWidth=2;fillColor=#dae8fc;fontColor=#233862;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="920" y="70" width="240" height="203" as="geometry" />
+    </mxCell>
+    <mxCell id="i_pk" value="PK id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_inscricao">
+      <mxGeometry y="28" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="i_c1" value="data_inscricao: TIMESTAMP" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_inscricao">
+      <mxGeometry y="53" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="i_c2" value="status: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_inscricao">
+      <mxGeometry y="78" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="i_fk1" value="FK usuario_id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_inscricao">
+      <mxGeometry y="103" width="240" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="i_fk2" value="FK encontro_id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_inscricao">
+      <mxGeometry y="128" width="240" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- Tabela: progresso_leitura -->
+    <mxCell id="t_progresso" value="progresso_leitura" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeColor=#233862;strokeWidth=2;fillColor=#dae8fc;fontColor=#233862;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="510" y="420" width="250" height="228" as="geometry" />
+    </mxCell>
+    <mxCell id="p_pk" value="PK id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_progresso">
+      <mxGeometry y="28" width="250" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="p_c1" value="capitulo_atual: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_progresso">
+      <mxGeometry y="53" width="250" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="p_c2" value="comentario: VARCHAR" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_progresso">
+      <mxGeometry y="78" width="250" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="p_c3" value="data_atualizacao: DATE" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_progresso">
+      <mxGeometry y="103" width="250" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="p_fk1" value="FK usuario_id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_progresso">
+      <mxGeometry y="128" width="250" height="25" as="geometry" />
+    </mxCell>
+    <mxCell id="p_fk2" value="FK obra_id: INT" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=fill;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontColor=#233862;fontSize=12;" vertex="1" parent="t_progresso">
+      <mxGeometry y="153" width="250" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- Relacionamentos (pé de galinha / 1..N) -->
+    <!-- usuario -> encontro -->
+    <mxCell id="r_u_e" value="agenda" style="endArrow=ERmany;startArrow=ERmandOne;html=1;strokeColor=#233862;strokeWidth=1.5;fontColor=#233862;fontSize=12;rounded=0;" edge="1" parent="1" source="t_usuario" target="t_encontro">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- usuario -> inscricao -->
+    <mxCell id="r_u_i" value="faz" style="endArrow=ERmany;startArrow=ERmandOne;html=1;strokeColor=#233862;strokeWidth=1.5;fontColor=#233862;fontSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="t_usuario" target="t_inscricao">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="185" y="40" />
+          <mxPoint x="1040" y="40" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+
+    <!-- usuario -> progresso_leitura -->
+    <mxCell id="r_u_p" value="registra" style="endArrow=ERmany;startArrow=ERmandOne;html=1;strokeColor=#233862;strokeWidth=1.5;fontColor=#233862;fontSize=12;rounded=0;" edge="1" parent="1" source="t_usuario" target="t_progresso">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- obra -> encontro -->
+    <mxCell id="r_o_e" value="baseia" style="endArrow=ERmany;startArrow=ERmandOne;html=1;strokeColor=#233862;strokeWidth=1.5;fontColor=#233862;fontSize=12;rounded=0;" edge="1" parent="1" source="t_obra" target="t_encontro">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- obra -> progresso_leitura -->
+    <mxCell id="r_o_p" value="refere-se a" style="endArrow=ERmany;startArrow=ERmandOne;html=1;strokeColor=#233862;strokeWidth=1.5;fontColor=#233862;fontSize=12;rounded=0;" edge="1" parent="1" source="t_obra" target="t_progresso">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- encontro -> inscricao -->
+    <mxCell id="r_e_i" value="possui" style="endArrow=ERmany;startArrow=ERmandOne;html=1;strokeColor=#233862;strokeWidth=1.5;fontColor=#233862;fontSize=12;rounded=0;" edge="1" parent="1" source="t_encontro" target="t_inscricao">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>
