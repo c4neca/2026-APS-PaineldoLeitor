@@ -6,7 +6,7 @@ IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao 
 
 **Autoria:** ANA VITÓRIA SCHACTAE BRANDÃO
 
-**Uso de IA:** Ferramenta de geração de texto (Gemini AI) utilizada como apoio na revisão textual dos arquivos e formatação de tabelas. Toda a análise do sistema, regras e decisões do projeto foram definidas pela autora.
+**Uso de IA:** A ferramenta de Inteligência Artificial Gemini AI foi usada como apoio na revisão dos arquivos e formatação de algumas tabelas. Toda a análise do sistema, regras e decisões do projeto foram definidas pela autora.
 
 **Cliente:** Ana Vitória Schactae Brandão, aluna bolsista e organizadora do clube do livro.
 ## Apresentação do projeto
